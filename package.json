@@ -1,0 +1,11 @@
+{
+  "name": "super-kart-racer",
+  "version": "1.0.0",
+  "description": "A pseudo-3D Mario Kart-style racing game built with HTML5 Canvas",
+  "scripts": {
+    "dev": "wrangler pages dev .",
+    "deploy": "wrangler pages deploy ."
+  },
+  "author": "",
+  "license": "MIT"
+}
